@@ -100,7 +100,7 @@ uploaded_files = st.file_uploader(
 
 # 4. Initialize Cloud LLM (Groq)
 llm = ChatGroq(
-    model="llama3.2:latest",
+    model="openai/gpt-oss-20b",
     api_key=st.secrets["GROQ_API_KEY"],
     temperature=0.3
 )
